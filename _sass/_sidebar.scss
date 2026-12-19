@@ -80,6 +80,7 @@
     display: block;
     width: auto;
     height: auto;
+    margin-bottom: 15px;
   }
 
   img {
@@ -134,6 +135,7 @@
   position: relative;
   display: table-cell;
   vertical-align: middle;
+  padding-left: 15px;
   font-family: $sans-serif;
   z-index: 10;
   position: relative;
@@ -147,6 +149,7 @@
 
   @include breakpoint($large) {
     display: block;
+    padding-left: 0;
   }
 
   button {
